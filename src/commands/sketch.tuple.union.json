@@ -1,0 +1,13 @@
+{
+    "SKETCH.TUPLE.UNION": {
+        "summary": "Computes union of Tuple sketches",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "destkey", "type": "key"},
+            {"name": "key1", "type": "key"},
+            {"name": "key2", "type": "key"}
+        ],
+        "since": "1.0.0",
+        "group": "tuple"
+    }
+}

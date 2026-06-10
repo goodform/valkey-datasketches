@@ -1,0 +1,9 @@
+{
+    "SKETCH.INFO": {
+        "summary": "Returns information about the datasketches module, including the list of implemented algorithms.",
+        "complexity": "O(1)",
+        "arguments": [],
+        "since": "1.0.0",
+        "group": "datasketches"
+    }
+}

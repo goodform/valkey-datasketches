@@ -1,0 +1,12 @@
+{
+    "SKETCH.RESERVOIR.SAMPLE": {
+        "summary": "Returns N random samples",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "count", "type": "integer"}
+        ],
+        "since": "1.0.0",
+        "group": "reservoir"
+    }
+}

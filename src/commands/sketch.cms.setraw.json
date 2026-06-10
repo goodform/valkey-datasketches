@@ -1,0 +1,12 @@
+{
+    "SKETCH.CMS.SETRAW": {
+        "summary": "Restores CountMin sketch from binary",
+        "complexity": "O(width*depth)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "data", "type": "string"}
+        ],
+        "since": "1.0.0",
+        "group": "countmin"
+    }
+}

@@ -1,0 +1,36 @@
+# IDE files
+.idea/
+*.vscode
+.vscode/*
+.trae/
+._agent/
+
+# Build temp files
+*build
+cmake-build-*/
+
+# Auto-generated files
+**/__pycache__/*
+test-data
+*.pyc
+*.bin
+*.o
+*.xo
+*.so
+*.d
+*.a
+*.log
+*.out
+
+# Worktrees
+.worktrees/
+
+# Others
+.DS_Store
+.attach_pid*
+venv/
+core.*
+valkeytests
+**/include
+**/report.html
+**/assets

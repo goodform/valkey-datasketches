@@ -1,0 +1,12 @@
+{
+    "SKETCH.HLL.MERGE": {
+        "summary": "Merges HLL sketches into destination",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "destkey", "type": "key"},
+            {"name": "sourcekey", "type": "key", "multiple": true}
+        ],
+        "since": "1.0.0",
+        "group": "hll"
+    }
+}

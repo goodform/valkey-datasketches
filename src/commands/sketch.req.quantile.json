@@ -1,0 +1,12 @@
+{
+    "SKETCH.REQ.QUANTILE": {
+        "summary": "Returns quantile values",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "rank", "type": "double", "multiple": true}
+        ],
+        "since": "1.0.0",
+        "group": "req"
+    }
+}

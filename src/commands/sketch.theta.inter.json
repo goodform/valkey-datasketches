@@ -1,0 +1,13 @@
+{
+    "SKETCH.THETA.INTER": {
+        "summary": "Computes intersection of two Theta sketches",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "destkey", "type": "key"},
+            {"name": "key1", "type": "key"},
+            {"name": "key2", "type": "key"}
+        ],
+        "since": "1.0.0",
+        "group": "theta"
+    }
+}

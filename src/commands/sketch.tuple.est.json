@@ -1,0 +1,11 @@
+{
+    "SKETCH.TUPLE.EST": {
+        "summary": "Returns cardinality estimate",
+        "complexity": "O(1)",
+        "arguments": [
+            {"name": "key", "type": "key"}
+        ],
+        "since": "1.0.0",
+        "group": "tuple"
+    }
+}

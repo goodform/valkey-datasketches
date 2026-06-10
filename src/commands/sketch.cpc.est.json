@@ -1,0 +1,11 @@
+{
+    "SKETCH.CPC.EST": {
+        "summary": "Returns the cardinality estimate of a CPC sketch as a float string.",
+        "complexity": "O(1)",
+        "arguments": [
+            {"name": "key", "type": "key"}
+        ],
+        "since": "1.0.0",
+        "group": "cpc"
+    }
+}

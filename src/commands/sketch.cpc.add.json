@@ -1,0 +1,12 @@
+{
+    "SKETCH.CPC.ADD": {
+        "summary": "Adds one or more items to a CPC sketch. Creates the key if it does not exist.",
+        "complexity": "O(N) where N is the number of items",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "item", "type": "string", "multiple": true}
+        ],
+        "since": "1.0.0",
+        "group": "cpc"
+    }
+}

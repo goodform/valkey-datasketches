@@ -1,0 +1,12 @@
+{
+    "SKETCH.RESERVOIR.ADD": {
+        "summary": "Adds items to a Reservoir sketch",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "item", "type": "string", "multiple": true}
+        ],
+        "since": "1.0.0",
+        "group": "reservoir"
+    }
+}

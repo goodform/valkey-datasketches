@@ -1,0 +1,13 @@
+{
+    "SKETCH.CPC.MERGE": {
+        "summary": "Merges multiple CPC sketch keys into a destination key.",
+        "complexity": "O(N) where N is the number of source keys",
+        "arguments": [
+            {"name": "destkey", "type": "key"},
+            {"name": "numkeys", "type": "integer"},
+            {"name": "key", "type": "key", "multiple": true}
+        ],
+        "since": "1.0.0",
+        "group": "cpc"
+    }
+}

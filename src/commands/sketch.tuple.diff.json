@@ -1,0 +1,13 @@
+{
+    "SKETCH.TUPLE.DIFF": {
+        "summary": "Computes difference of two Tuple sketches",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "destkey", "type": "key"},
+            {"name": "key1", "type": "key"},
+            {"name": "key2", "type": "key"}
+        ],
+        "since": "1.0.0",
+        "group": "tuple"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "SKETCH.REQ.CREATE": {
+        "summary": "Creates a REQ sketch",
+        "complexity": "O(1)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "k", "type": "integer", "optional": true}
+        ],
+        "since": "1.0.0",
+        "group": "req"
+    }
+}

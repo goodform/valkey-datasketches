@@ -1,0 +1,13 @@
+{
+    "SKETCH.KLL.MERGE": {
+        "summary": "Merges KLL sketches into destination",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "destkey", "type": "key"},
+            {"name": "numkeys", "type": "integer"},
+            {"name": "sourcekey", "type": "key", "multiple": true}
+        ],
+        "since": "1.0.0",
+        "group": "kll"
+    }
+}

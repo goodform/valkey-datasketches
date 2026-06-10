@@ -1,0 +1,13 @@
+{
+    "SKETCH.VAROPT.ADD": {
+        "summary": "Adds a weighted item to a VarOpt sketch",
+        "complexity": "O(1)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "item", "type": "string"},
+            {"name": "weight", "type": "double"}
+        ],
+        "since": "1.0.0",
+        "group": "varopt"
+    }
+}

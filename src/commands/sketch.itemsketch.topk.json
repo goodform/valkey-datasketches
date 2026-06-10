@@ -1,0 +1,12 @@
+{
+    "SKETCH.ITEMSKETCH.TOPK": {
+        "summary": "Returns top-K frequent items",
+        "complexity": "O(K)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "k", "type": "integer"}
+        ],
+        "since": "1.0.0",
+        "group": "itemsketch"
+    }
+}

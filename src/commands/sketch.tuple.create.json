@@ -1,0 +1,13 @@
+{
+    "SKETCH.TUPLE.CREATE": {
+        "summary": "Creates a Tuple sketch",
+        "complexity": "O(1)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "lgK", "type": "integer", "optional": true},
+            {"name": "seed", "type": "integer", "optional": true}
+        ],
+        "since": "1.0.0",
+        "group": "tuple"
+    }
+}

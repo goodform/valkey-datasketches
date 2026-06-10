@@ -1,0 +1,11 @@
+{
+    "SKETCH.CPC.INFO": {
+        "summary": "Returns metadata about a CPC sketch as a JSON string.",
+        "complexity": "O(1)",
+        "arguments": [
+            {"name": "key", "type": "key"}
+        ],
+        "since": "1.0.0",
+        "group": "cpc"
+    }
+}

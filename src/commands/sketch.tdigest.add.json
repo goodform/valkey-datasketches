@@ -1,0 +1,12 @@
+{
+    "SKETCH.TDIGEST.ADD": {
+        "summary": "Adds values to a TDigest sketch",
+        "complexity": "O(N)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "value", "type": "double", "multiple": true}
+        ],
+        "since": "1.0.0",
+        "group": "tdigest"
+    }
+}

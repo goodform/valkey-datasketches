@@ -1,0 +1,4 @@
+pytest>=7.0.0
+pytest-xdist>=3.0.0
+redis>=4.0.0
+valkey>=6.0.0

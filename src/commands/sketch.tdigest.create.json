@@ -1,0 +1,12 @@
+{
+    "SKETCH.TDIGEST.CREATE": {
+        "summary": "Creates a TDigest sketch",
+        "complexity": "O(1)",
+        "arguments": [
+            {"name": "key", "type": "key"},
+            {"name": "compression", "type": "integer", "optional": true}
+        ],
+        "since": "1.0.0",
+        "group": "tdigest"
+    }
+}
